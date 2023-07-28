@@ -10,5 +10,5 @@ Nesta pasta, ficam as classes responsáveis por conter as regras de negócios da
 ### Http
 Esta pasta é onde ficam os controladores, middlewares e outros componentes relacionados à camada de apresentação do projeto.
 
-### Models:
+### Models
 Aqui, ficam as classes que representam os modelos de dados da aplicação, que geralmente refletem a estrutura do banco de dados.
