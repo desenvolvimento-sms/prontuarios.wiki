@@ -1,1 +1,1 @@
-![uml](https://github.com/desenvolvimento-sms/prontuarios/assets/140830092/08e0d0fe-9550-47ff-93ef-800eb31c80e2)
+![uml](https://github.com/desenvolvimento-sms/prontuarios/assets/140830092/ca6c775e-6271-4d65-a40a-6daf9acde10e)
